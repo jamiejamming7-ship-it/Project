@@ -1,94 +1,207 @@
-.car {
-    z-index: 2;
-    width: 200px;
-    height: 60px;
-    background-color: red;
-    border-radius: 20px 20px 10px 10px;
-    position: absolute;
-    animation: drive 4s ease-in-out forwards;
-    bottom: 97px;
-    left: -200px;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: arial;
 }
 
-.car::before {
-    content: "";
-    position: absolute;
-    width: 110px;
-    height: 35px;
-    background-color: red;
-    top: -30px;
-    left: 35px;
-    border-radius: 50px 50px 0 0;
+.header-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding: 20px 0 20px 0;
+    gap: 20px;
 }
 
 body {
+    background-color: white;
     margin: 0;
-    padding: 0;
-    overflow: hidden;
-    min-height: 100vh;
+}
+.search {
+    justify-self: end;
 }
 
-body::after {
-    z-index: 0;
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
+.logo {
+    font-size: 28px;
+    font-weight: bold; 
+}
+
+.search input {
+    width: 180px;
+    height: 30px;
+    padding: 5px
+}
+
+.search button {
+    height: 30px;
+    width: 40px;
+    border: none;
+}
+
+nav ul {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    list-style: none;
+}
+nav a {
+    text-decoration: none;
+    color: gray;
+}
+nav {
+    background-color: #263746;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.banner {
+    background-color: #dce8ed;
+    padding: 40px;
+}
+.banner h1 {
+    font-size: 32px;
+    color: blue;
+    font-weight: bold;
+}
+.banner p {
+    font-size: 18px;
+    color: gray;
+    font-weight: normal;
+}
+
+.slider {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+.slider div {
+    background-color: #e8edf0;
+    padding: 15px;
+    min-height: 100px;
+}
+.slider span {
+    font-size: 24px;
+    color: #1685a5;
+    font-weight: bold;
+}
+.slider h3 {
+    font-size: 13px;
+    color: #263746;
+    margin-top: 10px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+.about h2 {
+    font-size: 20px;
+    color: #263746;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #1685a5;
+    padding-bottom: 8px;
+}
+.about img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+.about p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+.about a {
+    color: #1685a5;
+    font-size: 13px;
+    display: inline-block;
+    margin-top: 10px;
+}
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+.services h2 {
+    font-size: 18px;
+    color: #263746;
+    border-bottom: 2px solid #1685a5;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.services p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.5;
+}
+.services a {
+    color: #1685a5;
+    font-size: 13px;
+    display: inline-block;
+    margin-top: 10px;
+}
+.clients {
+    gap: 20px;
+    padding: 20px;
+}
+.clients h2 {
+    font-size: 18px;
+    color: #263746;
+    border-bottom: 2px solid #1685a5;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.client-logos {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+.clients img {
     width: 100%;
     height: 80px;
-    background-color: #555;
+    object-fit: contain;
 }
 
-body::before {
-    z-index: 1;
-    content: "";
-    position: absolute;
-    bottom: 38px;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: repeating-linear-gradient(
-        to right,
-        white 0px,
-        white 30px,
-        transparent 30px,
-        transparent 60px
-    );
+.social-icons {
+    display: flex;
+    gap: 10px;
 }
-
-.wheel {
+.social-icons img {
     width: 30px;
     height: 30px;
-    background-color: black;
-    border-radius: 50%;
-    position: absolute;
-    bottom: -17px;
+    object-fit: contain;
 }
-
-.wheel:nth-child(1) {
-    left: 20px;
+footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    background-attachment: #263746;
+    color: white;
+    background-color: #555;
 }
-
-.wheel:nth-child(2) {
-    left: 145px;
+footer h3 {
+    font-size: 15px;
+    color: #ffffff;
+    border-bottom: 1px solid #1685a5;
+    padding-bottom: 8px;
 }
-
-.window {
-    width: 65px;
-    height: 25px;
-    background-color: lightblue;
-    border-radius: 8px;
-    position: absolute;
-    left: 65px;
-    top: 8px;
+footer p {
+    font-size: 12px;
+    color: #cccccc;
+    line-height: 1.5;
+    margin-top: 10px;
 }
-
-@keyframes drive {
-    from {
-        left: -200px;
-    }
-    to {
-        left: calc(100vw - 250px);
-    }
+footer a {
+    text-decoration: none;
+    color:#cccccc;
+    font-size: 12px;
+    display: block;
+    margin-top: 8px;
 }
-
