@@ -205,9 +205,3 @@ footer a {
     display: block;
     margin-top: 8px;
 }
-
-@media (max-width: 480px) {
-  .process-grid {
-    grid-template-columns: repeat(1, 1fr);
-  }
-}
